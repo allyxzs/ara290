@@ -1,0 +1,8 @@
+[package]
+name = "ara290"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 290 · Privacidade em Comunidades — consentimento e limites do compartilhamento, local e privado."
+license = "MIT"
+
+[dependencies]
